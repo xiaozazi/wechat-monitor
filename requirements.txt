@@ -1,0 +1,7 @@
+# 本项目不捆绑第三方库源码；许可证见 NOTICE.md
+wechatauto-replica>=1.2.7,<2
+# GUI 文件发送辅助脚本另需：
+psutil>=5.9
+pyautogui>=0.9.54
+pywin32>=306
+Pillow>=10

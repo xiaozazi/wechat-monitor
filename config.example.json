@@ -1,0 +1,30 @@
+{
+  "interval_seconds": 30,
+  "db_recycle_seconds": 600,
+  "channel": "log",
+  "channel_options": {
+    "webhook": {
+      "url": "https://example.invalid/REPLACE_ME",
+      "kind": "generic"
+    },
+    "serverchan": {
+      "sendkey": "REPLACE_ME"
+    },
+    "pushplus": {
+      "token": "REPLACE_ME"
+    },
+    "filehelper": {
+      "target": "文件传输助手"
+    }
+  },
+  "quiet_hours": {
+    "enabled": false,
+    "start": "22:30",
+    "end": "07:00"
+  },
+  "filter": {
+    "mute_chats": [],
+    "mute_keywords": []
+  },
+  "max_items_per_push": 8
+}

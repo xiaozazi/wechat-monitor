@@ -1,0 +1,14 @@
+config.json
+.env
+*.pid
+*.log
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+state/
+queue/
+logs/
+out/
+exports/
+*.png
